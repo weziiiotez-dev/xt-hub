@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://cdn.sourceb.in/bins/KeEDsXxUqO/0"))()
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/MzLN5ncyFF/0"))()
